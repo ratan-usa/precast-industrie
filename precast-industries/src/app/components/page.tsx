@@ -22,9 +22,9 @@ export default function PrecastIndustriesLanding() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <div className="min-h-screen flex flex-col font-sans bg-slate-50 text-slate-900">
+    <div className="min-h-screen flex flex-col font-sans bg-blue-50 text-[#003882]">
 
-      <section className="relative bg-slate-900 text-white min-h-[85vh] flex items-center overflow-hidden">
+      <section className="relative bg-[#002b66] text-white min-h-[85vh] flex items-center overflow-hidden">
         {/* Background Video Layer */}
         <div className="absolute inset-0 z-0">
           <video
@@ -41,8 +41,9 @@ export default function PrecastIndustriesLanding() {
               type="video/mp4"
             />
           </video>
-          {/* Color Gradient Overlay for High Contrast */}
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-slate-950/80" />
+          <div className="absolute inset-0 z-0 mix-blend-overlay opacity-30">
+            <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-[#002b66]/80" />
+          </div>
         </div>
 
         {/* Hero Content */}
@@ -131,7 +132,7 @@ export default function PrecastIndustriesLanding() {
                   alt="Plant Production"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#002b66]/80 via-transparent to-transparent" />
                 <span className="absolute bottom-3 left-3 text-xs font-bold bg-secondary px-2.5 py-1 rounded text-white">
                   Automated Plant
                 </span>
@@ -142,7 +143,7 @@ export default function PrecastIndustriesLanding() {
                   alt="Precast Infrastructure"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#002b66]/80 via-transparent to-transparent" />
                 <span className="absolute bottom-3 left-3 text-xs font-bold bg-primary px-2.5 py-1 rounded text-white">
                   Civil Infrastructure
                 </span>
@@ -160,7 +161,7 @@ export default function PrecastIndustriesLanding() {
               <Building2 className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="font-bold text-slate-900">Custom Engineering</h4>
+              <h4 className="font-bold text-[#003882]">Custom Engineering</h4>
               <p className="text-xs text-slate-500 mt-1">Tailored architectural and structural components.</p>
             </div>
           </div>
@@ -170,27 +171,27 @@ export default function PrecastIndustriesLanding() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="font-bold text-slate-900">ISO Certified Quality</h4>
+              <h4 className="font-bold text-[#003882]">ISO Certified Quality</h4>
               <p className="text-xs text-slate-500 mt-1">Tested for extreme strength and longevity.</p>
             </div>
           </div>
 
           <div className="flex items-start gap-4">
             <div className="p-3 bg-primary/10 text-primary rounded-lg">
-              <Layers className="w-6 h-6" />
+              <Clock className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="font-bold text-slate-900">Rapid On-Site Assembly</h4>
+              <h4 className="font-bold text-[#003882]">Rapid On-Site Assembly</h4>
               <p className="text-xs text-slate-500 mt-1">Reduces construction timelines by up to 50%.</p>
             </div>
           </div>
 
           <div className="flex items-start gap-4">
             <div className="p-3 bg-secondary/10 text-secondary rounded-lg">
-              <Award className="w-6 h-6" />
+              <Trophy className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="font-bold text-slate-900">Industry Leader</h4>
+              <h4 className="font-bold text-[#003882]">Industry Leader</h4>
               <p className="text-xs text-slate-500 mt-1">Award-winning precast concrete manufacturing.</p>
             </div>
           </div>

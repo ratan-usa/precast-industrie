@@ -11,10 +11,10 @@ export default function Hero() {
             <div className="absolute inset-0 z-0">
                 <img
                     src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&q=80"
-                    alt="Precast Machinery Facility"
-                    className="w-full h-full object-cover opacity-25 mix-blend-overlay"
+                    alt="Precast Facility"
+                    className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#004aad] via-[#004aad]/90 to-slate-950/80" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#004aad] via-[#004aad]/90 to-[#002b66]/80" />
             </div>
 
             <div className="relative z-10 max-w-9xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -51,13 +51,13 @@ export default function Hero() {
                 {/* Featured Machinery Card */}
                 <div className="lg:col-span-5">
                     <div className="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/20 shadow-2xl">
-                        <div className="relative h-72 sm:h-80 rounded-lg overflow-hidden">
+                        <div className="relative rounded-lg overflow-hidden shadow-2xl border-4 border-white/10 group aspect-video">
                             <img
                                 src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&q=80"
-                                alt="Precast Machinery Setup"
-                                className="w-full h-full object-cover"
+                                alt="Precast Form System"
+                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                             />
-                            <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950 p-6">
+                            <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-[#002b66] p-6">
                                 <span className="text-xs font-bold text-[#fd4d03] uppercase tracking-wider">Featured System</span>
                                 <h3 className="text-xl font-bold text-white mt-1">Advanced Precast Battery & Form Systems</h3>
                             </div>
